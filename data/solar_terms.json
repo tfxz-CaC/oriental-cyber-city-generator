@@ -1,0 +1,218 @@
+[
+  {
+    "key": "lichun",
+    "name": "立春",
+    "season": "spring",
+    "approx_date": "2月3-5日",
+    "phenology": "东风解冻，蛰虫始振",
+    "city_event": "迎春灯市开市，城市园丁播撒智能种子",
+    "weather_bias": "clear"
+  },
+  {
+    "key": "yushui",
+    "name": "雨水",
+    "season": "spring",
+    "approx_date": "2月18-20日",
+    "phenology": "獭祭鱼，鸿雁来",
+    "city_event": "运河水位监测站开放日，雨幕轻轨首班加开",
+    "weather_bias": "rain"
+  },
+  {
+    "key": "jingzhe",
+    "name": "惊蛰",
+    "season": "spring",
+    "approx_date": "3月5-7日",
+    "phenology": "桃始华，仓庚鸣",
+    "city_event": "春雷唤醒全息山水，生态穹顶放飞传粉无人机",
+    "weather_bias": "rain"
+  },
+  {
+    "key": "chunfen",
+    "name": "春分",
+    "season": "spring",
+    "approx_date": "3月20-22日",
+    "phenology": "玄鸟至，雷乃发声",
+    "city_event": "昼夜平分庆典，城市灯光一半暖黄一半霓虹青",
+    "weather_bias": "clear"
+  },
+  {
+    "key": "qingming",
+    "name": "清明",
+    "season": "spring",
+    "approx_date": "4月4-6日",
+    "phenology": "桐始华，田鼠化为鴽",
+    "city_event": "数字祭扫与踏青专列，柳堤全息风筝会",
+    "weather_bias": "rain"
+  },
+  {
+    "key": "guyu",
+    "name": "谷雨",
+    "season": "spring",
+    "approx_date": "4月19-21日",
+    "phenology": "萍始生，鸣鸠拂其羽",
+    "city_event": "新茶上市，空中茶馆举办谷雨茶会",
+    "weather_bias": "rain"
+  },
+  {
+    "key": "lixia",
+    "name": "立夏",
+    "season": "summer",
+    "approx_date": "5月5-7日",
+    "phenology": "蝼蝈鸣，蚯蚓出",
+    "city_event": "夏夜市集开幕，荷塘冷却系统启动",
+    "weather_bias": "clear"
+  },
+  {
+    "key": "xiaoman",
+    "name": "小满",
+    "season": "summer",
+    "approx_date": "5月20-22日",
+    "phenology": "苦菜秀，靡草死",
+    "city_event": "麦田光伏进入丰收模式，城市粮仓开放参观",
+    "weather_bias": "clear"
+  },
+  {
+    "key": "mangzhong",
+    "name": "芒种",
+    "season": "summer",
+    "approx_date": "6月5-7日",
+    "phenology": "螳螂生，鵙始鸣",
+    "city_event": "农忙机器人下田，梅雨预警系统上线",
+    "weather_bias": "rain"
+  },
+  {
+    "key": "xiazhi",
+    "name": "夏至",
+    "season": "summer",
+    "approx_date": "6月21-22日",
+    "phenology": "鹿角解，蝉始鸣",
+    "city_event": "最长白昼庆典，日晷广场全天光影秀",
+    "weather_bias": "sunset"
+  },
+  {
+    "key": "xiaoshu",
+    "name": "小暑",
+    "season": "summer",
+    "approx_date": "7月6-8日",
+    "phenology": "温风至，蟋蟀居壁",
+    "city_event": "纳凉夜市与冰镇酸梅汤自动售卖季",
+    "weather_bias": "clear"
+  },
+  {
+    "key": "dashu",
+    "name": "大暑",
+    "season": "summer",
+    "approx_date": "7月22-24日",
+    "phenology": "腐草为萤，土润溽暑",
+    "city_event": "萤火虫全息秀，城市降温雾森全开",
+    "weather_bias": "rain"
+  },
+  {
+    "key": "liqiu",
+    "name": "立秋",
+    "season": "autumn",
+    "approx_date": "8月7-9日",
+    "phenology": "凉风至，白露降",
+    "city_event": "秋日市集开幕，银杏大道开始变色",
+    "weather_bias": "clear"
+  },
+  {
+    "key": "chushu",
+    "name": "处暑",
+    "season": "autumn",
+    "approx_date": "8月22-24日",
+    "phenology": "鹰乃祭鸟，天地始肃",
+    "city_event": "暑气退散夜跑，屋顶农场秋收预告",
+    "weather_bias": "sunset"
+  },
+  {
+    "key": "bailu",
+    "name": "白露",
+    "season": "autumn",
+    "approx_date": "9月7-9日",
+    "phenology": "鸿雁来，玄鸟归",
+    "city_event": "晨雾观景台开放，芦苇湿地候鸟监测季",
+    "weather_bias": "fog"
+  },
+  {
+    "key": "qiufen",
+    "name": "秋分",
+    "season": "autumn",
+    "approx_date": "9月22-24日",
+    "phenology": "雷始收声，蛰虫坯户",
+    "city_event": "丰收庆典与昼夜平分灯光秀",
+    "weather_bias": "sunset"
+  },
+  {
+    "key": "hanlu",
+    "name": "寒露",
+    "season": "autumn",
+    "approx_date": "10月8-9日",
+    "phenology": "鸿雁来宾，雀入大水为蛤",
+    "city_event": "菊花展与温酒夜市，城市供暖预热",
+    "weather_bias": "fog"
+  },
+  {
+    "key": "shuangjiang",
+    "name": "霜降",
+    "season": "autumn",
+    "approx_date": "10月23-24日",
+    "phenology": "豺乃祭兽，草木黄落",
+    "city_event": "霜花玻璃艺术节，柿子市集开市",
+    "weather_bias": "clear"
+  },
+  {
+    "key": "lidong",
+    "name": "立冬",
+    "season": "winter",
+    "approx_date": "11月7-8日",
+    "phenology": "水始冰，地始冻",
+    "city_event": "冬藏市集与饺子机器人大赛",
+    "weather_bias": "clear"
+  },
+  {
+    "key": "xiaoxue",
+    "name": "小雪",
+    "season": "winter",
+    "approx_date": "11月22-23日",
+    "phenology": "虹藏不见，天气上升地气下降",
+    "city_event": "初雪预报发布，屋檐融雪系统待命",
+    "weather_bias": "snow"
+  },
+  {
+    "key": "daxue",
+    "name": "大雪",
+    "season": "winter",
+    "approx_date": "12月6-8日",
+    "phenology": "鹖鴠不鸣，虎始交",
+    "city_event": "雪国列车专线，冰雕全息展",
+    "weather_bias": "snow"
+  },
+  {
+    "key": "dongzhi",
+    "name": "冬至",
+    "season": "winter",
+    "approx_date": "12月21-23日",
+    "phenology": "蚯蚓结，麋角解",
+    "city_event": "最长夜晚灯会，汤圆与饺子双城争霸",
+    "weather_bias": "snow"
+  },
+  {
+    "key": "xiaohan",
+    "name": "小寒",
+    "season": "winter",
+    "approx_date": "1月5-7日",
+    "phenology": "雁北乡，鹊始巢",
+    "city_event": "冰上集市开幕，城市热力地图发布",
+    "weather_bias": "snow"
+  },
+  {
+    "key": "dahan",
+    "name": "大寒",
+    "season": "winter",
+    "approx_date": "1月20-21日",
+    "phenology": "鸡乳，征鸟厉疾",
+    "city_event": "年货大集与春节倒计时灯光秀",
+    "weather_bias": "snow"
+  }
+]

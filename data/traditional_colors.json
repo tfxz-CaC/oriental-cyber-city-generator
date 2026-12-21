@@ -1,0 +1,146 @@
+[
+  {
+    "name": "朱红",
+    "hex": "#FF4C00",
+    "pinyin": "zhuhong",
+    "usage": "宫墙、灯笼、节庆主色"
+  },
+  {
+    "name": "牡丹红",
+    "hex": "#EE2A42",
+    "pinyin": "mudanhong",
+    "usage": "牡丹、花市、盛装"
+  },
+  {
+    "name": "蜀锦红",
+    "hex": "#C81623",
+    "pinyin": "shujinhong",
+    "usage": "蜀锦、织物纹样"
+  },
+  {
+    "name": "土红",
+    "hex": "#B35C44",
+    "pinyin": "tuhong",
+    "usage": "壁画矿物颜料、陶土"
+  },
+  {
+    "name": "朱砂",
+    "hex": "#FF461F",
+    "pinyin": "zhusha",
+    "usage": "印章、点缀、警示光"
+  },
+  {
+    "name": "赭石",
+    "hex": "#845A33",
+    "pinyin": "zheshi",
+    "usage": "壁画、山石、木构"
+  },
+  {
+    "name": "茶褐",
+    "hex": "#5D3A1A",
+    "pinyin": "chahe",
+    "usage": "茶汤、竹木、沉稳底色"
+  },
+  {
+    "name": "明黄",
+    "hex": "#FFB61E",
+    "pinyin": "minghuang",
+    "usage": "皇家建筑、丰收、灯火"
+  },
+  {
+    "name": "鎏金",
+    "hex": "#EACD76",
+    "pinyin": "liujin",
+    "usage": "金属光泽、藻井、牌匾"
+  },
+  {
+    "name": "柳绿",
+    "hex": "#AFDD22",
+    "pinyin": "liulv",
+    "usage": "春柳、新芽"
+  },
+  {
+    "name": "竹青",
+    "hex": "#789262",
+    "pinyin": "zhuqing",
+    "usage": "竹林、清雅建筑"
+  },
+  {
+    "name": "石绿",
+    "hex": "#16A951",
+    "pinyin": "shilv",
+    "usage": "壁画矿物绿、山水"
+  },
+  {
+    "name": "水绿",
+    "hex": "#D4F2E7",
+    "pinyin": "shuilv",
+    "usage": "水巷、薄荷光、清凉感"
+  },
+  {
+    "name": "天青",
+    "hex": "#B0D5DF",
+    "pinyin": "tianqing",
+    "usage": "雨过天青、瓷器、远山"
+  },
+  {
+    "name": "石青",
+    "hex": "#1685A9",
+    "pinyin": "shiqing",
+    "usage": "壁画矿物蓝、深空"
+  },
+  {
+    "name": "黛青",
+    "hex": "#426666",
+    "pinyin": "daiqing",
+    "usage": "远山、瓦当、江南"
+  },
+  {
+    "name": "烟灰",
+    "hex": "#8A8D8F",
+    "pinyin": "yanhui",
+    "usage": "雾气、石桥、过渡色"
+  },
+  {
+    "name": "藕荷",
+    "hex": "#E4C6D0",
+    "pinyin": "ouhe",
+    "usage": "荷花、柔光、晚霞边缘"
+  },
+  {
+    "name": "月白",
+    "hex": "#D6ECF0",
+    "pinyin": "yuebai",
+    "usage": "月光、白墙、留白"
+  },
+  {
+    "name": "米白",
+    "hex": "#F9F4DC",
+    "pinyin": "mibai",
+    "usage": "宣纸、米浆、暖白墙面"
+  },
+  {
+    "name": "霜白",
+    "hex": "#E9F1F6",
+    "pinyin": "shuangbai",
+    "usage": "霜雪、清晨、冰晶"
+  },
+  {
+    "name": "墨黑",
+    "hex": "#50616D",
+    "pinyin": "mohei",
+    "usage": "水墨、夜空层次"
+  },
+  {
+    "name": "玄黑",
+    "hex": "#622A1D",
+    "pinyin": "xuanhei",
+    "usage": "玄色、深邃底色"
+  },
+  {
+    "name": "霓虹青",
+    "hex": "#00F5D4",
+    "pinyin": "nihongqing",
+    "usage": "赛博光效（现代演绎）"
+  }
+]

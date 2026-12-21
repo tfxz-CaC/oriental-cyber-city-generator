@@ -1,0 +1,509 @@
+{
+  "name": "长安星港",
+  "district": "未来长安",
+  "district_key": "changan",
+  "season": "秋",
+  "weather": "紫粉晚霞与建筑边缘的金色轮廓光",
+  "seed": 20261221,
+  "landmarks": [
+    "大明宫数据穹顶",
+    "曲江全息湖",
+    "丝路空港"
+  ],
+  "transport": [
+    "磁悬浮胡旋列车",
+    "低空丝路飞舟",
+    "地下朱雀快线"
+  ],
+  "resident": "徐云舒（空中茶馆说书人）",
+  "story_hook": "霜降之夜，徐云舒（空中茶馆说书人）在大明宫数据穹顶发现一段被城市遗忘的记忆，决定乘磁悬浮胡旋列车穿越整座未来长安把它送回主人身边。",
+  "image_prompt": "16:9 电影概念图，长安星港，未来长安，霜降时节，紫粉晚霞与建筑边缘的金色轮廓光。城市融合唐制屋檐、朱红立柱、青铜纹样与空中连廊，季节元素为银杏、桂花香气可视化光粒与金色晚霞，物候：豺乃祭兽，草木黄落。传统色板：朱红(#FF4C00)、明黄(#FFB61E)、石青(#1685A9)、月白(#D6ECF0)、玄黑(#622A1D)。地标包括大明宫数据穹顶、曲江全息湖、丝路空港，交通包括磁悬浮胡旋列车、低空丝路飞舟、地下朱雀快线。榫卯结构与未来材料结合，青铜纹样成为建筑发光线路，全息山水漂浮在楼宇之间。前景有行人与小型飞行器，中景是层叠塔楼，远景是云雾山峦，真实材质、清晰空间层次、无文字、无水印。",
+  "video_prompt": "以概念图为首帧生成10秒16:9连续镜头：0—2.5秒低空推进，长安星港天际线，唐制屋檐、朱红立柱、青铜纹样与空中连廊，紫粉晚霞与建筑边缘的金色轮廓光；2.5—5秒跟随横移，徐云舒走入大明宫数据穹顶，人群与灯火交错；5—7.5秒沿塔楼上升，榫卯塔楼与磁悬浮胡旋列车交错穿行；7.5—10秒缓慢拉开，全息山水展开，城市灯火与星河相连，停留在完整构图。建筑结构、灯光方向和天气保持连续，不跳切，不突然变焦，不出现文字乱码。",
+  "negative_prompt": "建筑结构变形、屋檐粘连、文字乱码、水印、人物五官漂移、手指畸形、荧光过饱和、镜头瞬移、背景闪烁、过度锐化",
+  "douyin_caption": "长安星港｜如果中国古城长成了未来城市\n霜降之夜，徐云舒（空中茶馆说书人）在大明宫数据穹顶发现一段被城市遗忘的记忆，决定乘磁悬浮胡旋列车穿越整座未来长安把它送回主人身边。\n#霜降 #东方赛博 #中国文化 #国风 #AI视频 #未来城市",
+  "version": "1.1.0",
+  "motto": "万国衣冠，星港灯火",
+  "solar_term": {
+    "key": "shuangjiang",
+    "name": "霜降",
+    "season": "autumn",
+    "date": "10月23-24日",
+    "phenology": "豺乃祭兽，草木黄落",
+    "city_event": "霜花玻璃艺术节，柿子市集开市"
+  },
+  "palette": [
+    {
+      "name": "朱红",
+      "hex": "#FF4C00",
+      "pinyin": "zhuhong",
+      "role": "主色",
+      "usage": "宫墙、灯笼、节庆主色"
+    },
+    {
+      "name": "明黄",
+      "hex": "#FFB61E",
+      "pinyin": "minghuang",
+      "role": "辅色",
+      "usage": "皇家建筑、丰收、灯火"
+    },
+    {
+      "name": "石青",
+      "hex": "#1685A9",
+      "pinyin": "shiqing",
+      "role": "点缀色",
+      "usage": "壁画矿物蓝、深空"
+    },
+    {
+      "name": "月白",
+      "hex": "#D6ECF0",
+      "pinyin": "yuebai",
+      "role": "留白/底色",
+      "usage": "月光、白墙、留白"
+    },
+    {
+      "name": "玄黑",
+      "hex": "#622A1D",
+      "pinyin": "xuanhei",
+      "role": "夜色/深色",
+      "usage": "玄色、深邃底色"
+    },
+    {
+      "name": "石绿",
+      "hex": "#16A951",
+      "pinyin": "shilv",
+      "role": "惊喜色",
+      "usage": "壁画矿物绿、山水"
+    }
+  ],
+  "neighborhoods": [
+    {
+      "id": "N1",
+      "name": "锦鲤文化坊",
+      "function": "文化坊",
+      "function_key": "culture",
+      "color": "#7c5cff",
+      "grid": {
+        "row": 0,
+        "col": 0
+      },
+      "population_wan": 4.3,
+      "buildings": [
+        "藻井穹顶",
+        "石刻光影墙"
+      ],
+      "landmark": "大明宫数据穹顶",
+      "description": "以藻井穹顶为核心的文化坊，融合唐制屋檐与智能城市系统。"
+    },
+    {
+      "id": "N2",
+      "name": "白虎学宫区",
+      "function": "学宫区",
+      "function_key": "education",
+      "color": "#4cc9f0",
+      "grid": {
+        "row": 0,
+        "col": 1
+      },
+      "population_wan": 15.1,
+      "buildings": [
+        "云端书院"
+      ],
+      "landmark": "曲江全息湖",
+      "description": "以云端书院为核心的学宫区，融合唐制屋檐与智能城市系统。"
+    },
+    {
+      "id": "N3",
+      "name": "听雪水巷区",
+      "function": "水巷区",
+      "function_key": "leisure",
+      "color": "#48cae4",
+      "grid": {
+        "row": 0,
+        "col": 2
+      },
+      "population_wan": 13.6,
+      "buildings": [
+        "空中茶馆",
+        "园林叠楼"
+      ],
+      "landmark": "丝路空港",
+      "description": "以空中茶馆为核心的水巷区，融合唐制屋檐与智能城市系统。"
+    },
+    {
+      "id": "N4",
+      "name": "麒麟工坊区",
+      "function": "工坊区",
+      "function_key": "industry",
+      "color": "#ff7ab6",
+      "grid": {
+        "row": 1,
+        "col": 0
+      },
+      "population_wan": 15.3,
+      "buildings": [
+        "空中茶馆",
+        "坊市院落"
+      ],
+      "landmark": "空中茶馆",
+      "description": "以空中茶馆为核心的工坊区，融合唐制屋檐与智能城市系统。"
+    },
+    {
+      "id": "N5",
+      "name": "凤凰市集坊",
+      "function": "市集坊",
+      "function_key": "commercial",
+      "color": "#f4b942",
+      "grid": {
+        "row": 1,
+        "col": 1
+      },
+      "population_wan": 2.8,
+      "buildings": [
+        "临水骑楼",
+        "坊市院落"
+      ],
+      "landmark": "临水骑楼",
+      "description": "以临水骑楼为核心的市集坊，融合唐制屋檐与智能城市系统。"
+    },
+    {
+      "id": "N6",
+      "name": "朱雀栖居坊",
+      "function": "栖居坊",
+      "function_key": "residential",
+      "color": "#00c2a8",
+      "grid": {
+        "row": 1,
+        "col": 2
+      },
+      "population_wan": 7.1,
+      "buildings": [
+        "竹编塔楼",
+        "榫卯塔楼"
+      ],
+      "landmark": "竹编塔楼",
+      "description": "以竹编塔楼为核心的栖居坊，融合唐制屋檐与智能城市系统。"
+    },
+    {
+      "id": "N7",
+      "name": "青龙生态苑",
+      "function": "生态苑",
+      "function_key": "ecology",
+      "color": "#80ed99",
+      "grid": {
+        "row": 2,
+        "col": 0
+      },
+      "population_wan": 6.8,
+      "buildings": [
+        "生态穹顶",
+        "温室花市"
+      ],
+      "landmark": "生态穹顶",
+      "description": "以生态穹顶为核心的生态苑，融合唐制屋檐与智能城市系统。"
+    },
+    {
+      "id": "N8",
+      "name": "临渊能源区",
+      "function": "能源区",
+      "function_key": "energy",
+      "color": "#ef476f",
+      "grid": {
+        "row": 2,
+        "col": 1
+      },
+      "population_wan": 15.9,
+      "buildings": [
+        "能源灯塔"
+      ],
+      "landmark": "能源灯塔",
+      "description": "以能源灯塔为核心的能源区，融合唐制屋檐与智能城市系统。"
+    },
+    {
+      "id": "N9",
+      "name": "栖凤空港区",
+      "function": "空港区",
+      "function_key": "transport",
+      "color": "#ffd166",
+      "grid": {
+        "row": 2,
+        "col": 2
+      },
+      "population_wan": 8.4,
+      "buildings": [
+        "空港驿站"
+      ],
+      "landmark": "空港驿站",
+      "description": "以空港驿站为核心的空港区，融合唐制屋檐与智能城市系统。"
+    }
+  ],
+  "buildings": [
+    {
+      "name": "藻井穹顶",
+      "category": "culture",
+      "description": "以敦煌藻井为灵感的穹顶展览空间",
+      "neighborhood": "锦鲤文化坊",
+      "height_m": 288,
+      "energy_rating": "A"
+    },
+    {
+      "name": "石刻光影墙",
+      "category": "culture",
+      "description": "石刻纹样与投影光影结合的文化墙",
+      "neighborhood": "锦鲤文化坊",
+      "height_m": 66,
+      "energy_rating": "B+"
+    },
+    {
+      "name": "云端书院",
+      "category": "education",
+      "description": "高空书院与全息课堂",
+      "neighborhood": "白虎学宫区",
+      "height_m": 88,
+      "energy_rating": "A"
+    },
+    {
+      "name": "空中茶馆",
+      "category": "leisure",
+      "description": "悬挑于楼宇之间的盖碗茶空间",
+      "neighborhood": "听雪水巷区",
+      "height_m": 288,
+      "energy_rating": "A+"
+    },
+    {
+      "name": "园林叠楼",
+      "category": "leisure",
+      "description": "把园林叠山理水搬上立面的建筑",
+      "neighborhood": "听雪水巷区",
+      "height_m": 128,
+      "energy_rating": "B+"
+    },
+    {
+      "name": "坊市院落",
+      "category": "commercial",
+      "description": "唐制坊市格局的现代商业院落",
+      "neighborhood": "麒麟工坊区",
+      "height_m": 88,
+      "energy_rating": "A+"
+    },
+    {
+      "name": "临水骑楼",
+      "category": "commercial",
+      "description": "临水而建、底层通透的骑楼街区",
+      "neighborhood": "凤凰市集坊",
+      "height_m": 128,
+      "energy_rating": "A"
+    },
+    {
+      "name": "竹编塔楼",
+      "category": "residential",
+      "description": "竹编肌理幕墙的生态住宅",
+      "neighborhood": "朱雀栖居坊",
+      "height_m": 48,
+      "energy_rating": "A"
+    },
+    {
+      "name": "榫卯塔楼",
+      "category": "residential",
+      "description": "无钉榫卯结构与智能材料结合的高层住宅",
+      "neighborhood": "朱雀栖居坊",
+      "height_m": 88,
+      "energy_rating": "A"
+    },
+    {
+      "name": "生态穹顶",
+      "category": "ecology",
+      "description": "恒温恒湿的城市生态保育穹顶",
+      "neighborhood": "青龙生态苑",
+      "height_m": 48,
+      "energy_rating": "A"
+    },
+    {
+      "name": "温室花市",
+      "category": "ecology",
+      "description": "智能温室与花卉交易市场",
+      "neighborhood": "青龙生态苑",
+      "height_m": 48,
+      "energy_rating": "A+"
+    },
+    {
+      "name": "能源灯塔",
+      "category": "energy",
+      "description": "集储能、照明与导航于一体的灯塔",
+      "neighborhood": "临渊能源区",
+      "height_m": 48,
+      "energy_rating": "A+"
+    },
+    {
+      "name": "空港驿站",
+      "category": "transport",
+      "description": "低空飞行器起降与换乘驿站",
+      "neighborhood": "栖凤空港区",
+      "height_m": 66,
+      "energy_rating": "A"
+    }
+  ],
+  "npcs": [
+    {
+      "name": "徐云舒",
+      "age": 42,
+      "occupation": "空中茶馆说书人",
+      "trait": "沉静内敛",
+      "dream": "让一幅千年壁画在星港上空重新亮起",
+      "quote": "老手艺不怕新机器，怕的是没人看。",
+      "home": "听雪水巷区"
+    },
+    {
+      "name": "杨栖迟",
+      "age": 65,
+      "occupation": "牡丹育种师",
+      "trait": "沉静内敛",
+      "dream": "写一本记录普通人日常的城市志",
+      "quote": "老手艺不怕新机器，怕的是没人看。",
+      "home": "青龙生态苑"
+    },
+    {
+      "name": "周听雨",
+      "age": 53,
+      "occupation": "牡丹育种师",
+      "trait": "幽默健谈",
+      "dream": "让每个街区都有一棵会讲故事的树",
+      "quote": "灯火亮起来，城市就有了心跳。",
+      "home": "凤凰市集坊"
+    },
+    {
+      "name": "徐南乔",
+      "age": 33,
+      "occupation": "传统色配色师",
+      "trait": "雷厉风行",
+      "dream": "绘制一张属于这座城市的二十四节气地图",
+      "quote": "慢一点，茶还热着。",
+      "home": "朱雀栖居坊"
+    },
+    {
+      "name": "马知遥",
+      "age": 62,
+      "occupation": "低空飞舟邮差",
+      "trait": "温和而执着",
+      "dream": "让每个街区都有一棵会讲故事的树",
+      "quote": "灯火亮起来，城市就有了心跳。",
+      "home": "锦鲤文化坊"
+    }
+  ],
+  "festivals": [
+    {
+      "name": "上元灯会·全息巡游",
+      "when": "城市庆典日",
+      "description": "未来长安最盛大的节日，大明宫数据穹顶周边灯火通明，磁悬浮胡旋列车彻夜运行。"
+    },
+    {
+      "name": "霜降·城市事件",
+      "when": "10月23-24日",
+      "description": "霜花玻璃艺术节，柿子市集开市。"
+    },
+    {
+      "name": "芒种市集",
+      "when": "6月5-7日",
+      "description": "农忙机器人下田，梅雨预警系统上线。"
+    },
+    {
+      "name": "大暑市集",
+      "when": "7月22-24日",
+      "description": "萤火虫全息秀，城市降温雾森全开。"
+    }
+  ],
+  "economy": {
+    "population_wan": 89.3,
+    "industries_share_percent": {
+      "丝路贸易": 12,
+      "文化遗产数字化": 14,
+      "低空物流": 59,
+      "沉浸式演艺": 15
+    },
+    "energy_mix_percent": {
+      "曲江水电": 29,
+      "屋顶光伏瓦": 31,
+      "地热井群": 26,
+      "储能灯塔": 14
+    },
+    "tech_level": 80,
+    "green_index": 72,
+    "happiness_index": 92,
+    "night_economy_index": 69,
+    "note": "虚构设定数值，仅用于世界观与短视频文案，不代表真实城市数据。"
+  },
+  "storyline": [
+    {
+      "act": "第一幕·入城",
+      "title": "霜降之夜",
+      "summary": "徐云舒（空中茶馆说书人）在霜降抵达长安星港，豺乃祭兽，草木黄落，整座未来长安在灯火中苏醒。"
+    },
+    {
+      "act": "第二幕·相遇",
+      "title": "大明宫数据穹顶",
+      "summary": "在大明宫数据穹顶，徐云舒发现一段被城市遗忘的记忆，决定乘磁悬浮胡旋列车穿越街区寻找主人。"
+    },
+    {
+      "act": "第三幕·穿城",
+      "title": "九坊灯火",
+      "summary": "旅程穿过文化坊、市集坊与水巷区，每位居民都留下一条线索，城市的节气系统随之逐一点亮。"
+    },
+    {
+      "act": "第四幕·庆典",
+      "title": "上元灯会·全息巡游",
+      "summary": "庆典之夜，记忆被送回主人身边，全息山水在楼宇间展开，徐云舒离梦想又近了一步：让一幅千年壁画在星港上空重新亮起。"
+    },
+    {
+      "act": "尾声·留白",
+      "title": "万国衣冠，星港灯火",
+      "summary": "镜头拉开，长安星港的灯火与星河相连。万国衣冠，星港灯火。"
+    }
+  ],
+  "storyboard": [
+    {
+      "shot": 1,
+      "time": "0—2.5秒",
+      "shot_type": "大全景",
+      "camera": "低空推进",
+      "visual": "长安星港天际线，唐制屋檐、朱红立柱、青铜纹样与空中连廊，紫粉晚霞与建筑边缘的金色轮廓光",
+      "audio": "城市环境音+远处钟声",
+      "prompt_zh": "16:9，大全景，低空推进，长安星港天际线，唐制屋檐、朱红立柱、青铜纹样与空中连廊，紫粉晚霞与建筑边缘的金色轮廓光，霜降氛围，真实材质，无文字无水印",
+      "prompt_en": "16:9, 大全景 shot, 低空推进 camera move, Future Chang'an, Tang-dynasty eaves, vermilion pillars, bronze patterns, sky bridges, cinematic lighting, no text, no watermark"
+    },
+    {
+      "shot": 2,
+      "time": "2.5—5秒",
+      "shot_type": "中景",
+      "camera": "跟随横移",
+      "visual": "徐云舒走入大明宫数据穹顶，人群与灯火交错",
+      "audio": "脚步声+市集人声",
+      "prompt_zh": "16:9，中景，跟随横移，徐云舒走入大明宫数据穹顶，人群与灯火交错，霜降氛围，真实材质，无文字无水印",
+      "prompt_en": "16:9, 中景 shot, 跟随横移 camera move, Future Chang'an, Tang-dynasty eaves, vermilion pillars, bronze patterns, sky bridges, cinematic lighting, no text, no watermark"
+    },
+    {
+      "shot": 3,
+      "time": "5—7.5秒",
+      "shot_type": "航拍",
+      "camera": "沿塔楼上升",
+      "visual": "榫卯塔楼与磁悬浮胡旋列车交错穿行",
+      "audio": "风声+引擎轻鸣",
+      "prompt_zh": "16:9，航拍，沿塔楼上升，榫卯塔楼与磁悬浮胡旋列车交错穿行，霜降氛围，真实材质，无文字无水印",
+      "prompt_en": "16:9, 航拍 shot, 沿塔楼上升 camera move, Future Chang'an, Tang-dynasty eaves, vermilion pillars, bronze patterns, sky bridges, cinematic lighting, no text, no watermark"
+    },
+    {
+      "shot": 4,
+      "time": "7.5—10秒",
+      "shot_type": "大全景",
+      "camera": "缓慢拉开",
+      "visual": "全息山水展开，城市灯火与星河相连，停留在完整构图",
+      "audio": "音乐收束+钟声",
+      "prompt_zh": "16:9，大全景，缓慢拉开，全息山水展开，城市灯火与星河相连，停留在完整构图，霜降氛围，真实材质，无文字无水印",
+      "prompt_en": "16:9, 大全景 shot, 缓慢拉开 camera move, Future Chang'an, Tang-dynasty eaves, vermilion pillars, bronze patterns, sky bridges, cinematic lighting, no text, no watermark"
+    }
+  ],
+  "image_prompt_en": "16:9 cinematic concept art, 长安星港, Future Chang'an, solar term 霜降, featuring Tang-dynasty eaves, vermilion pillars, bronze patterns, sky bridges, traditional Chinese color palette (zhuhong #FF4C00, minghuang #FFB61E, shiqing #1685A9, yuebai #D6ECF0, xuanhei #622A1D), mortise-and-tenon structures with future materials, bronze patterns as glowing circuit lines, holographic mountains between towers, layered depth, photorealistic materials, no text, no watermark.",
+  "video_prompt_en": "Use the concept art as the first frame, 10s 16:9 continuous shot: low-altitude push through the streets, rise along mortise-and-tenon towers, holographic mountains unfold between buildings, pull back to the full skyline. Stable architecture and lighting, no jump cuts, no sudden zoom, no garbled text.",
+  "ratio": "16:9",
+  "duration": 10,
+  "season_key": "autumn",
+  "weather_key": "sunset"
+}

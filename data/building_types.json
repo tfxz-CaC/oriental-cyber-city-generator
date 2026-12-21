@@ -1,0 +1,82 @@
+[
+  {
+    "name": "榫卯塔楼",
+    "category": "residential",
+    "description": "无钉榫卯结构与智能材料结合的高层住宅"
+  },
+  {
+    "name": "空中茶馆",
+    "category": "leisure",
+    "description": "悬挑于楼宇之间的盖碗茶空间"
+  },
+  {
+    "name": "藻井穹顶",
+    "category": "culture",
+    "description": "以敦煌藻井为灵感的穹顶展览空间"
+  },
+  {
+    "name": "坊市院落",
+    "category": "commercial",
+    "description": "唐制坊市格局的现代商业院落"
+  },
+  {
+    "name": "临水骑楼",
+    "category": "commercial",
+    "description": "临水而建、底层通透的骑楼街区"
+  },
+  {
+    "name": "壁画长廊",
+    "category": "culture",
+    "description": "可交互的数字壁画长廊"
+  },
+  {
+    "name": "生态穹顶",
+    "category": "ecology",
+    "description": "恒温恒湿的城市生态保育穹顶"
+  },
+  {
+    "name": "数据塔",
+    "category": "technology",
+    "description": "以传统纹样为发光线路的数据中心塔"
+  },
+  {
+    "name": "夜市长街",
+    "category": "commercial",
+    "description": "全天候智能夜市与非遗摊位"
+  },
+  {
+    "name": "云端书院",
+    "category": "education",
+    "description": "高空书院与全息课堂"
+  },
+  {
+    "name": "能源灯塔",
+    "category": "energy",
+    "description": "集储能、照明与导航于一体的灯塔"
+  },
+  {
+    "name": "空港驿站",
+    "category": "transport",
+    "description": "低空飞行器起降与换乘驿站"
+  },
+  {
+    "name": "园林叠楼",
+    "category": "leisure",
+    "description": "把园林叠山理水搬上立面的建筑"
+  },
+  {
+    "name": "石刻光影墙",
+    "category": "culture",
+    "description": "石刻纹样与投影光影结合的文化墙"
+  },
+  {
+    "name": "竹编塔楼",
+    "category": "residential",
+    "description": "竹编肌理幕墙的生态住宅"
+  },
+  {
+    "name": "温室花市",
+    "category": "ecology",
+    "description": "智能温室与花卉交易市场"
+  }
+]

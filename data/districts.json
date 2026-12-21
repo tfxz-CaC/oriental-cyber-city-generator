@@ -1,0 +1,260 @@
+{
+  "changan": {
+    "title": "未来长安",
+    "title_en": "Future Chang'an",
+    "motifs": "唐制屋檐、朱红立柱、青铜纹样与空中连廊",
+    "motifs_en": "Tang-dynasty eaves, vermilion pillars, bronze patterns, sky bridges",
+    "landmarks": [
+      "大明宫数据穹顶",
+      "曲江全息湖",
+      "丝路空港"
+    ],
+    "transport": [
+      "磁悬浮胡旋列车",
+      "低空丝路飞舟",
+      "地下朱雀快线"
+    ],
+    "architecture": [
+      "重檐塔楼",
+      "坊市院落",
+      "空中连廊",
+      "穹顶市集"
+    ],
+    "industries": [
+      "丝路贸易",
+      "文化遗产数字化",
+      "低空物流",
+      "沉浸式演艺"
+    ],
+    "energy": [
+      "曲江水电",
+      "屋顶光伏瓦",
+      "地热井群",
+      "储能灯塔"
+    ],
+    "festival": "上元灯会·全息巡游",
+    "motto": "万国衣冠，星港灯火",
+    "palette": [
+      "朱红",
+      "明黄",
+      "石青",
+      "月白",
+      "玄黑"
+    ]
+  },
+  "jiangnan": {
+    "title": "赛博江南",
+    "title_en": "Cyber Jiangnan",
+    "motifs": "白墙黛瓦、石拱桥、全息水巷与雨幕灯影",
+    "motifs_en": "white walls, dark tiles, stone arch bridges, holographic water lanes",
+    "landmarks": [
+      "云端园林",
+      "数字运河",
+      "听雨数据塔"
+    ],
+    "transport": [
+      "智能乌篷船",
+      "水巷无人摆渡车",
+      "雨幕轻轨"
+    ],
+    "architecture": [
+      "临水骑楼",
+      "园林叠楼",
+      "桥上茶馆",
+      "雨幕回廊"
+    ],
+    "industries": [
+      "水乡文旅",
+      "丝绸智能织造",
+      "水质传感",
+      "园林机器人"
+    ],
+    "energy": [
+      "运河潮汐能",
+      "雨水回收发电",
+      "屋顶光伏瓦",
+      "湿地储能"
+    ],
+    "festival": "听雨节·水巷灯影",
+    "motto": "烟雨入城，灯影成河",
+    "palette": [
+      "黛青",
+      "月白",
+      "烟灰",
+      "水绿",
+      "藕荷"
+    ]
+  },
+  "dunhuang": {
+    "title": "敦煌星港",
+    "title_en": "Dunhuang Starport",
+    "motifs": "飞天飘带、藻井穹顶、矿物色彩与沙漠空港",
+    "motifs_en": "flying-apsara ribbons, caisson ceilings, mineral pigments, desert spaceport",
+    "landmarks": [
+      "莫高星港",
+      "飞天轨道环",
+      "鸣沙能源阵列"
+    ],
+    "transport": [
+      "沙海磁浮列车",
+      "壁画巡游艇",
+      "近地轨道接驳舱"
+    ],
+    "architecture": [
+      "藻井穹顶",
+      "崖壁栈楼",
+      "沙漠空港塔",
+      "壁画长廊"
+    ],
+    "industries": [
+      "壁画修复",
+      "航天接驳",
+      "沙漠光伏",
+      "矿物颜料工坊"
+    ],
+    "energy": [
+      "鸣沙光伏阵列",
+      "风沙涡轮",
+      "熔盐储热",
+      "轨道微波输电"
+    ],
+    "festival": "飞天节·壁画苏醒夜",
+    "motto": "大漠孤烟，星河入画",
+    "palette": [
+      "石青",
+      "石绿",
+      "赭石",
+      "土红",
+      "鎏金"
+    ]
+  },
+  "shanhai": {
+    "title": "山海云城",
+    "title_en": "Shanhai Cloud City",
+    "motifs": "层叠山峦、云端栈道、榫卯塔楼与全息瀑布",
+    "motifs_en": "layered peaks, cloud plank roads, mortise-and-tenon towers, holographic waterfalls",
+    "landmarks": [
+      "昆仑云梯",
+      "山海生物档案馆",
+      "悬空瀑布电站"
+    ],
+    "transport": [
+      "云端缆车",
+      "峡谷飞行器",
+      "山体垂直电梯"
+    ],
+    "architecture": [
+      "悬空栈楼",
+      "榫卯塔楼",
+      "云端书院",
+      "瀑布观景台"
+    ],
+    "industries": [
+      "生态档案",
+      "山地救援无人机",
+      "云端教育",
+      "高山农业"
+    ],
+    "energy": [
+      "悬空瀑布电站",
+      "山风涡轮",
+      "云雾集水",
+      "地热井群"
+    ],
+    "festival": "山海节·异兽巡游",
+    "motto": "山海有灵，云端有城",
+    "palette": [
+      "竹青",
+      "霜白",
+      "墨黑",
+      "朱砂",
+      "天青"
+    ]
+  },
+  "luoyang": {
+    "title": "牡丹洛阳",
+    "title_en": "Peony Luoyang",
+    "motifs": "牡丹花纹、龙门石刻光影、隋唐建筑与智能花市",
+    "motifs_en": "peony patterns, Longmen grotto light-play, Sui-Tang architecture, smart flower markets",
+    "landmarks": [
+      "牡丹基因花园",
+      "龙门全息长廊",
+      "洛水能源桥"
+    ],
+    "transport": [
+      "花市巡游车",
+      "洛水飞桥",
+      "牡丹季专列"
+    ],
+    "architecture": [
+      "花市长廊",
+      "石刻光影墙",
+      "隋唐坊楼",
+      "温室穹顶"
+    ],
+    "industries": [
+      "牡丹育种",
+      "花市电商",
+      "石刻数字化",
+      "香氛科技"
+    ],
+    "energy": [
+      "洛水水电",
+      "花田光伏",
+      "地热井群",
+      "储能灯塔"
+    ],
+    "festival": "牡丹花会·夜放洛阳",
+    "motto": "唯有牡丹真国色，今朝开在云端",
+    "palette": [
+      "牡丹红",
+      "藕荷",
+      "月白",
+      "柳绿",
+      "鎏金"
+    ]
+  },
+  "chengdu": {
+    "title": "蜀都云城",
+    "title_en": "Shudu Cloud City",
+    "motifs": "竹编结构、盖碗茶空间、蜀锦纹样与空中茶馆",
+    "motifs_en": "bamboo-weave structures, gaiwan tea spaces, Shu brocade patterns, sky teahouses",
+    "landmarks": [
+      "蜀锦数据塔",
+      "熊猫生态穹顶",
+      "锦江全息夜市"
+    ],
+    "transport": [
+      "竹影轻轨",
+      "锦江夜游艇",
+      "低空茶馆接驳车"
+    ],
+    "architecture": [
+      "竹编塔楼",
+      "空中茶馆",
+      "锦纹幕墙",
+      "生态穹顶"
+    ],
+    "industries": [
+      "蜀锦织造",
+      "茶文化体验",
+      "生态保育",
+      "夜市经济"
+    ],
+    "energy": [
+      "锦江水电",
+      "竹林碳汇",
+      "屋顶光伏瓦",
+      "湿地储能"
+    ],
+    "festival": "盖碗茶节·锦江夜宴",
+    "motto": "巴适得很，云端喝茶",
+    "palette": [
+      "竹青",
+      "茶褐",
+      "米白",
+      "蜀锦红",
+      "黛青"
+    ]
+  }
+}
