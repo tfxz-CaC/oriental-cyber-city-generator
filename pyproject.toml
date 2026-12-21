@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oriental-cyber-city-generator"
+version = "1.1.0"
+description = "Generate deterministic Oriental cyberpunk cities: maps, solar terms, traditional palettes, NPCs, storylines, bilingual AI prompts and storyboards."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "tfxz-CaC" }]
+keywords = ["chinese-culture", "cyberpunk", "city-generator", "ai-video", "prompt-engineering", "svg"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Artistic Software",
+  "Topic :: Multimedia :: Graphics",
+]
+
+[project.scripts]
+oriental-cyber-city = "city_generator:main"
+
+[tool.setuptools]
+py-modules = ["city_generator"]
