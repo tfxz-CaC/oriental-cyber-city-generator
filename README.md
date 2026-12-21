@@ -72,7 +72,6 @@ python3 city_generator.py validate --district chengdu --seed 42
 - [六城画廊](examples/gallery.svg) · [画廊 HTML](examples/gallery.html)
 - [未来长安设定集](examples/changan.md) · [交互 HTML](examples/changan.html) · [街区地图](examples/changan-map.svg) · [海报](examples/changan-poster.svg) · [壁纸](examples/changan-wallpaper.svg) · [分享图](examples/changan-share.svg) · [分镜表](examples/changan-storyboard.md) · [节气日历](examples/changan-calendar.md)
 - [赛博江南](examples/jiangnan.md) · [敦煌星港](examples/dunhuang.md) · [山海云城](examples/shanhai.md) · [牡丹洛阳](examples/luoyang.md) · [蜀都云城](examples/chengdu.md)
-- [批量生成索引](examples/batch/index.md)
 
 ## 项目结构
 
